@@ -27,6 +27,8 @@ radarr:
           until_quality: Bluray-1080p
           until_score: 10000
         min_format_score: 0
+        # The film's own language, not a dub. Radarr-only, recyclarr 9 and later.
+        language: Original
         quality_sort: top
         qualities:
           - name: Bluray-1080p
@@ -52,6 +54,7 @@ radarr:
           until_quality: Bluray-2160p
           until_score: 10000
         min_format_score: 0
+        language: Original
         quality_sort: top
         qualities:
           - name: Bluray-2160p
