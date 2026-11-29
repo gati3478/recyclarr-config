@@ -57,7 +57,7 @@ One profile per resolution on each side — two Radarr profiles for movies, two 
 
 ## Usage
 
-1. Install [Recyclarr](https://recyclarr.dev/) 9 or later (or use the Docker image): the Radarr profiles set `language`, which 8.x rejects
+1. Install [Recyclarr](https://recyclarr.dev/) 9 or later: the Radarr profiles set `language`, which 8.x rejects. The Docker image runs a server that syncs on its own schedule; the commands below then run through `docker exec`
 2. Copy `recyclarr.yml` into recyclarr's config directory
 3. Create a `secrets.yml` beside it with four keys — `radarr_url`, `radarr_api_key`, `sonarr_url`, `sonarr_api_key` — which the file references with `!secret`, so it names no URL or key itself
 4. Preview, then apply:
